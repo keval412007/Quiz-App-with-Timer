@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz App with Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container" id="start-screen">
+    <h1>Quiz Application</h1>
+    <p>You have 15 seconds per question.</p>
+    <button onclick="startQuiz()">Start Quiz</button>
+  </div>
+
+  <div class="container hide" id="quiz-screen">
+    <div class="header">
+      <span id="question-number"></span>
+      <div class="timer-wrap">
+        <span id="timer" aria-live="polite">Time Left: 15s</span>
+        <div id="time-bar" class="time-bar" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <h2 id="question-text" aria-live="polite"></h2>
+    <div id="options-container"></div>
+
+    <button id="next-btn" class="hide" onclick="nextQuestion()">Next</button>
+  </div>
+
+  <div class="container hide" id="result-screen">
+    <h2>Quiz Completed </h2>
+    <p id="score-text"></p>
+    <button onclick="restartQuiz()">Restart Quiz</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
